@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs>
+    <linearGradient id="g4" x1="0" x2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g4)" rx="12"/>
+  <g fill="#fff" font-family="sans-serif">
+    <text x="20" y="48" font-size="22" font-weight="700">Graphic</text>
+    <text x="20" y="94" font-size="18">Design Basics</text>
+    <text x="20" y="150" font-size="12" opacity="0.95">Instructor: Sara Ahmed</text>
+  </g>
+</svg>

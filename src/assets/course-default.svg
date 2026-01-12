@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <rect width="100%" height="100%" fill="#eef2ff" rx="12"/>
+  <g fill="#6366f1" font-family="sans-serif">
+    <text x="20" y="56" font-size="26" font-weight="700">Course</text>
+    <text x="20" y="100" font-size="18">Thumbnail</text>
+    <text x="20" y="160" font-size="12" opacity="0.8">No image available</text>
+  </g>
+</svg>
